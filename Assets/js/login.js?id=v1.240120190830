@@ -1,0 +1,98 @@
+var backimgs = [
+    //"../assets/theme/global/images/gallery/login4.jpg",
+    //"../assets/theme/global/images/gallery/login3.jpg",
+    //"../assets/theme/global/images/gallery/login2.jpg",
+    //"../assets/theme/global/images/gallery/login.jpg",
+    "../assets/img/wallpaper-2024.png"
+]
+$.backstretch(backimgs);
+
+//$.backstretch(backimgs, {
+//    fade: 600,
+//    duration: 4000
+//});
+
+//$('#image-cb').attr('checked', false);
+
+/*$("#name").jkey('enter', function(){
+  $("#password").focus();
+});
+
+$("#password").jkey('enter', function(){
+  if ($("#name").val() === '')
+  {
+    $("#name").focus();
+  }
+  else
+  {
+    
+  }
+});*/
+
+//-------------------------------------------------
+//Intro JS
+function startIntro(){
+        var intro = introJs();
+          intro.setOptions({
+            steps: [
+              {
+                intro: "¿Cómo iniciar sesion? Debe seguir los siguientes pasos..."
+              },
+              {
+                element: '#name',
+                intro: "Digite el usuario que le fue proporcionado anteriormente por el administrador o su jefe inmediato.",
+                position: 'right'
+              },
+              {
+                element: '#password',
+                intro: "Digite la contraseña que le fue proporcionado anteriormente por el administrador o su jefe inmediato.",
+                position: 'right'
+              },
+              {
+                element: '#submit-form',
+                intro: 'Clic para entrar al sistema.',
+                position: 'left'
+              }
+            ]
+          });
+
+          intro.start();
+      }
+$("#active_help").click(function () {
+  startIntro();
+});
+
+$(document).on('click', '#btn_iniciar', async function (e) {
+    var id = $(this).data('id');
+    console.log(id);
+    await $.ajax({
+        type: 'post',
+        url: '/Login/LoginAdmin?id=' + id,
+        success: function (data) {
+            if (data.response) {
+                window.location = '/';
+            }
+            else {
+                Mensaje(data.message);
+            }
+        }
+    });
+});
+
+function copyrightPos(){
+    var windowHeight = $(window).height();
+    if (windowHeight < 700) {
+        $('.account-copyright').css('position', 'relative').css('margin-top', 40);
+    }
+    else {
+        $('.account-copyright').css('position', '').css('margin-top', '');
+    }
+}
+$(function () {
+    $('#tbl-empleados-login-admin').dataTable();
+});
+
+
+$(window).resize(function () {
+    copyrightPos();
+});

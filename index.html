@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="/Assets/img/logos/favicon.ico">
+    <title>Talento Humano UGB</title>
+    <link href="/Assets/theme/global/css/style.css" rel="stylesheet" />
+    <link href="/Assets/theme/global/css/ui.css" rel="stylesheet" />
+    <link href="/Assets/theme/global/plugins/bootstrap-loading/lada.min.css" rel="stylesheet" />
+
+    <link href="/Assets/theme/global/css/style.css" rel="stylesheet" />
+    <link href="/Assets/theme/global/css/theme.css" rel="stylesheet" />
+    <link href="/Assets/theme/global/css/ui.css" rel="stylesheet" />
+    <link href="/Assets/plugins/uikit/css/components/notify.min.css" rel="stylesheet" />
+    <link href="/Assets/css/style.css" rel="stylesheet" />
+    <link href="/Assets/css/spinner.css" rel="stylesheet" />
+
+    <style>
+        .rowselected {
+            font-weight: bold !important;
+        }
+    </style>
+</head>
+
+<body class="account2" data-page="login">
+    <div class="modal-opacity">
+    </div>
+    <div class="modal-visible">
+        <div class="vertical-center">
+            <center>
+                <img src="/Assets/img/loaderballs.gif" width="25%" />
+                <br />
+                <strong style="font-size:18px">ESPERE UN MOMENTO...</strong>
+            </center>
+        </div>
+    </div>
+    <div class="container" id="login-block">
+        <i class="user-img icons-faces-users-03"></i>
+        <div class="account-info bg-azul-ugb" style="background-color:#003e91">
+            <h3>Talento Humano UGB</h3>
+            <br>
+            <center><img src="/Assets/img/logos/logo_blanco_vertical.png" width="120" /></center>
+        </div>
+        <div class="account-form">
+            <form autocomplete="off" class="form" id="loginform" method="post">
+                <center>
+                    <h3><strong>Iniciar</strong> Sesion</h3>
+                </center>
+                <div class="append-icon">
+                    <input autofocus="true" class="form-control form-white username required" data-val="true"
+                        data-val-length="El usuario no puede ser mayor a 25 caracteres" data-val-length-max="25"
+                        data-val-required="Usuario es obligatorio" name="Usuario" placeholder="Usuario" required="true"
+                        type="text" value="" />
+                    <i class="icon-user"></i>
+                    <span><span class="field-validation-valid badge bg-red" data-valmsg-for="Usuario"
+                            data-valmsg-replace="true"></span></span>
+                </div>
+                <br />
+                <div class="append-icon m-b-20">
+                    <input class="form-control form-white password required" data-val="true"
+                        data-val-length="La contraseña no puede ser mayor 25 caracteres" data-val-length-max="25"
+                        data-val-required="Contraseña es obligatoria" name="Password" placeholder="Contraseña"
+                        required="true" type="password" />
+                    <i class="icon-lock"></i>
+                    <span><span class="field-validation-valid badge bg-red" data-valmsg-for="Password"
+                            data-valmsg-replace="true"></span></span>
+                </div>
+                <input type="hidden" name="ReturnUrl" value="/" />
+                <div class="form-footer">
+                    <center><button type="submit" id="submit-form" class="btn btn-lg btn-dark btn-rounded ladda-button"
+                            data-ajax="true" data-style="expand-left">Entrar</button></center>
+                </div>
+            </form>
+        </div>
+    </div>
+    <p class="account-copyright">
+        <span>Copyright © 2026 </span><span>Unidad de Tecnología - Universidad Gerardo Barrios</span>
+    </p>
+
+    <!-- Preloader -->
+    <script src="/Assets/js/jquery-3.3.1.min.js"></script>
+    <script src="/Assets/js/jquery-migrate-3.0.1.min.js"></script>
+    <!--JS-->
+    <!--<script src="~/Assets/theme/global/plugins/gsap/main-gsap.min.js"></script>-->
+    <script src="/Assets/theme/global/plugins/bootstrap/js/bootstrap.min.js"></script>
+    <script src="/Assets/theme/global/plugins/backstretch/backstretch.min.js"></script>
+    <script src="/Assets/theme/global/plugins/bootstrap-loading/lada.min.js"></script>
+    <script src="/Assets/theme/global/plugins/datatables/jquery.dataTables.min.js"></script>
+
+    <script src="/Assets/theme/global/plugins/jstree/jstree.min.js"></script>
+    <script src="/Assets/theme/global/plugins/mcustom-scrollbar/jquery.mCustomScrollbar.concat.min.js"></script>
+    <script src="/Assets/js/jquery.form.js"></script>
+    <script src="/Assets/js/jquery.validate.min.js"></script>
+    <script src="/Assets/js/jquery.validate.unobtrusive.min.js"></script>
+    <script src="/Assets/plugins/uikit/js/uikit.min.js"></script>
+    <script src="/Assets/plugins/uikit/js/components/notify.min.js"></script>
+    <script src="/Assets/js/main.js"></script>
+    <script src="/Assets/js/jquery.mask.min.js"></script>
+
+    <!-- include summernote css/js -->
+    <link href="https://cdn.jsdelivr.net/npm/summernote@0.9.0/dist/summernote.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/summernote@0.9.0/dist/summernote.min.js"></script>
+
+    <script src="/Assets/js/login.js?id=v1.240120190830"></script>
+
+    <div class="backstretch"
+        style="left: 0px; top: 0px; overflow: hidden; margin: 0px; padding: 0px; height: 657px; width: 1294px; z-index: -999999; position: fixed;">
+        <img src="./wallpaper-2024.png"
+            style="position: absolute; margin: 0px; padding: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; width: 1294px; height: 727.875px; max-height: none; max-width: none; z-index: -999999; left: 0px; top: -35.4375px;">
+    </div>
+
+    <style>
+        thead th {
+            background-color: #303030 !important;
+            color: #FFF !important
+        }
+    </style>
+
+    <script>
+        $(document).on('click', '.sidebar a', function () {
+            $('.mCSB_container').css('overflow', 'auto');
+        });
+
+        document.querySelector("#loginform").addEventListener("submit", async function (e) {
+            e.preventDefault();
+
+            const form = e.currentTarget;
+            const submitBtn = form.querySelector('[type="submit"]');
+            const formData = new FormData(form);
+
+            if (submitBtn) submitBtn.disabled = true;
+
+            try {
+                const response = await fetch("insertContact.php", {
+                    method: "POST",
+                    body: new URLSearchParams(formData)
+                });
+
+                if (!response.ok) {
+                    throw new Error(`Error HTTP: ${response.status}`);
+                }
+
+                const data = await response.json();
+
+                if (data.success) {
+                    form.reset();
+                    console.log(data.message);
+                } else {
+                    console.error(data.message);
+                }
+            } catch (error) {
+                console.error("Error al enviar el formulario:", error);
+            } finally {
+                if (submitBtn) submitBtn.disabled = false;
+            }
+        });
+
+    </script>
+
+</body>
+
+</html>
